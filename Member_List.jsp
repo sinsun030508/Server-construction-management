@@ -41,7 +41,7 @@
 	</tr>
 
 </table>
-인토딩방식 : <%= request.getCharacterEncoding() %><br>
+인코딩방식 : <%= request.getCharacterEncoding() %><br>
 클라이언트 URL :<%= request.getRequestURI() %><br>
 전송방식 :<%= request.getRequestedSessionId() %><br>
 
