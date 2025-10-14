@@ -20,7 +20,8 @@
 
 %>
 <form action="Member_Delete_OK.jsp" method="post">
- 	id: <%= id %><input type="hidden" name="_id" value=<%= id %>><br>
+ 	id: <%= id %>
+	<input type="hidden" name="_id" value=<%= id %>><br>
 	성명: <%= name%><input type="hidden" name="_name" value=<%= name %>><br>
 	주소: <%= addr%><input type="hidden" name="_addr" value=<%= addr %>><br>
 	종교: <%= rel%><input type="hidden" name="_rel" value=<%= rel %>><br>
